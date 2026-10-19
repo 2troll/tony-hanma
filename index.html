@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Tony Hanma · Model · Osaka</title>
+<meta name="description" content="Commercial model based in Osaka. 182 cm, 81 kg. 41 photos from the latest shoot, each in 4K.">
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://2troll.github.io/tony-hanma/">
+<meta property="og:title" content="Tony Hanma · Model · Osaka">
+<meta property="og:description" content="Commercial model based in Osaka. 182 cm, 81 kg. 41 photos in 4K.">
+<meta property="og:image" content="https://2troll.github.io/tony-hanma/preview.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://2troll.github.io/tony-hanma/preview.jpg">
+<meta name="theme-color" content="#0f1012">
+<link rel="icon" href="icon.jpg"><link rel="apple-touch-icon" href="icon.jpg">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}</style>
+</head>
+<body>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500;800;900&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* Book nocturno de la sesión de Masashi: la nave de flores con tubos fluorescentes manda.
+   Nombre gigante condensado (letrero industrial), fotos a sangre, numeración de fotograma como en la hoja de contacto, ámbar de la camiseta nº 60 como único acento. */
+:root{
+  --night:#0f1012;      /* fondo: la nave de noche */
+  --slab:#17181b;       /* superficies */
+  --tube:#eef1f0;       /* texto: luz de tubo fluorescente */
+  --dust:#8d918f;       /* texto secundario */
+  --rule:#2a2c30;       /* líneas */
+  --amber:#e7a93a;      /* la camiseta nº 60 */
+  --display:"Big Shoulders Display","Oswald","Arial Narrow",sans-serif;
+  --serif:"Newsreader","Iowan Old Style",Georgia,serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+.lenis.lenis-stopped{overflow:hidden}
+body{background:var(--night);color:var(--tube);font:400 17px/1.55 var(--serif);-webkit-font-smoothing:antialiased;overflow-x:clip}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--night)}
+img{display:block;max-width:100%}
+a{color:inherit}
+.g{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.in{max-width:1440px;margin:0 auto}
+.lab{font:500 11px/1.3 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--dust)}
+.fr{font:500 11px var(--mono);letter-spacing:.1em;color:var(--amber);font-variant-numeric:tabular-nums}
+h1,h2,h3{font-family:var(--display);font-weight:800;text-transform:uppercase;line-height:.86;text-wrap:balance}
+:focus-visible{outline:2px solid var(--amber);outline-offset:3px}
+
+/* barra */
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:color-mix(in srgb,var(--night) 82%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--rule)}
+.bar .in{display:flex;justify-content:space-between;align-items:center;height:52px;gap:16px}
+.bar b{font:800 18px var(--display);letter-spacing:.08em;text-transform:uppercase}
+.bar nav{display:flex;gap:clamp(12px,3vw,28px)}
+.bar nav a{font:500 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:var(--dust)}
+.bar nav a:hover{color:var(--tube)}
+@media (max-width:520px){.bar nav a:nth-child(n+3){display:none}}
+
+/* portada: nombre sobre la foto, foto a sangre a la derecha */
+.hero{position:relative;padding-block:clamp(18px,3vw,36px) clamp(40px,6vw,80px)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:clamp(16px,3vw,40px);align-items:end}
+.hero h1{font-size:clamp(88px,17vw,280px);letter-spacing:-.01em;position:relative;z-index:2}
+.hero h1 .l2{display:block;color:transparent;-webkit-text-stroke:1.5px var(--tube)}
+.hero .tag{font:italic 400 clamp(20px,2.2vw,28px)/1.3 var(--serif);color:var(--dust);margin-top:clamp(16px,2vw,28px);max-width:30ch}
+.hero .tag em{color:var(--tube)}
+.pic{position:relative;overflow:hidden;background:var(--slab)}
+.hero .pic{aspect-ratio:4/5;clip-path:inset(0 0 0 0)}
+.hero .pic img{width:100%;height:115%;object-fit:cover;object-position:50% 30%}
+.hero .pic .fr{position:absolute;left:12px;bottom:10px}
+@media (max-width:820px){.hero .in{grid-template-columns:1fr}.hero .pic{order:-1;aspect-ratio:4/5}.hero h1{margin-top:-.62em}}
+
+/* ficha: solo lo que consta */
+.stats{border-block:1px solid var(--rule)}
+.stats .in{display:grid;grid-template-columns:repeat(6,minmax(0,1fr))}
+.st{padding:18px 0 18px 16px;border-left:1px solid var(--rule)}
+.st:first-child{border-left:0;padding-left:0}
+.st b{display:block;font:800 clamp(28px,3.4vw,46px)/1 var(--display);text-transform:uppercase;font-variant-numeric:tabular-nums}
+@media (max-width:860px){.stats .in{grid-template-columns:repeat(3,minmax(0,1fr))}.st:nth-child(4){border-left:0;padding-left:0}.st:nth-child(n+4){border-top:1px solid var(--rule)}}
+@media (max-width:440px){.stats .in{grid-template-columns:repeat(2,minmax(0,1fr))}.st{border-left:0!important;padding-left:0!important;border-top:1px solid var(--rule)}.st:nth-child(-n+2){border-top:0}}
+
+/* cabecera de sección */
+.sh{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;padding-top:clamp(56px,9vw,120px);margin-bottom:clamp(18px,3vw,32px)}
+.sh h2{font-size:clamp(56px,9vw,140px)}
+.sh p{max-width:42ch;color:var(--dust)}
+
+/* selección: carril horizontal fijado en escritorio */
+.reel{overflow:hidden}
+.track{display:flex;gap:clamp(10px,1.4vw,20px);width:max-content;padding-right:max(16px,env(safe-area-inset-right,0px))}
+.track figure{width:clamp(260px,30vw,460px);flex:none}
+.track .pic{aspect-ratio:2/3}
+.track img{width:100%;height:100%;object-fit:cover}
+.cap{display:flex;justify-content:space-between;gap:12px;margin-top:8px}
+.cap span{font:italic 400 15px var(--serif);color:var(--dust)}
+@media (max-width:820px){.reel{overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}.track figure{width:72vw;scroll-snap-align:start}}
+
+/* looks: cada capítulo con una foto grande y sus compañeras */
+.look{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(10px,1.4vw,18px);margin-top:clamp(36px,6vw,80px)}
+.look header{grid-column:1/-1;display:flex;align-items:baseline;gap:16px;border-top:1px solid var(--rule);padding-top:12px}
+.look h3{font-size:clamp(34px,4.4vw,64px)}
+.look header .lab{margin-left:auto}
+.look figure{cursor:zoom-in}
+.look .pic{aspect-ratio:2/3}
+.look .pic img{width:100%;height:112%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.look figure:hover .pic img{transform:scale(1.04)}
+.look .L{grid-column:span 6}.look .M{grid-column:span 3}.look .W{grid-column:span 6}.look .W .pic{aspect-ratio:3/2}
+.look .M:nth-of-type(4n+2){margin-top:clamp(0px,8vw,140px)}
+@media (max-width:820px){.look{grid-template-columns:repeat(2,minmax(0,1fr))}.look .L,.look .W{grid-column:1/-1}.look .M{grid-column:span 1;margin-top:0!important}}
+
+/* hoja de contacto: los 41 fotogramas */
+.sheet{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:6px;background:var(--slab);padding:clamp(10px,1.4vw,16px)}
+.sheet button{all:unset;cursor:zoom-in;position:relative;display:block}
+.sheet img{width:100%;aspect-ratio:2/3;object-fit:cover;filter:grayscale(.35) brightness(.88);transition:filter .3s}
+.sheet button:hover img,.sheet button:focus-visible img{filter:none}
+.sheet .fr{position:absolute;left:5px;top:4px;font-size:10px;text-shadow:0 1px 3px #000}
+
+/* trabajos */
+.job{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,2fr);gap:clamp(18px,4vw,56px);border-top:1px solid var(--rule);padding-block:clamp(20px,3vw,32px)}
+.job h3{font-size:clamp(34px,4vw,58px)}
+.job .when{margin:10px 0 8px;color:var(--amber)}
+.job p{color:var(--dust);max-width:52ch}
+.job .pics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.job .pics img{width:100%;aspect-ratio:3/2;object-fit:cover;cursor:zoom-in}
+@media (max-width:820px){.job{grid-template-columns:1fr}}
+
+/* composite: tarjeta troquelada con sello holográfico */
+.comp{padding-block:clamp(56px,9vw,120px)}
+.card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);background:var(--tube);color:var(--night);position:relative;max-width:1100px;margin:0 auto}
+.card::before,.card::after{content:"";position:absolute;left:calc(46.5% - 14px);width:28px;height:28px;border-radius:50%;background:var(--night)}
+.card::before{top:-14px}.card::after{bottom:-14px}
+.card .front{padding:clamp(12px,1.6vw,18px);border-right:2px dashed color-mix(in srgb,var(--night) 30%,transparent)}
+.card .front img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 30%}
+.card .back{padding:clamp(14px,2vw,26px);display:flex;flex-direction:column;gap:16px;min-width:0}
+.card .nm{font:900 clamp(44px,6vw,84px)/.85 var(--display);text-transform:uppercase}
+.card .mini{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.card .mini img{aspect-ratio:2/3;object-fit:cover;width:100%}
+.card dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 16px;border-top:2px solid var(--night);padding-top:12px}
+.card dt{font:500 10px var(--mono);letter-spacing:.14em;text-transform:uppercase;opacity:.6}
+.card dd{font:800 22px var(--display);text-transform:uppercase}
+.seal{position:absolute;right:clamp(12px,2vw,24px);top:clamp(12px,2vw,24px);width:92px;height:92px;border-radius:50%;display:grid;place-items:center;text-align:center;font:500 8.5px/1.25 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#1a1a1a;
+  background:conic-gradient(from var(--a,0deg),#f6d38a,#c9f0e4,#d8c8f6,#f7c1d4,#f6d38a);box-shadow:inset 0 0 0 3px rgba(255,255,255,.55),inset 0 0 0 5px rgba(0,0,0,.12);transform:rotate(-12deg)}
+@media (max-width:820px){.card{grid-template-columns:1fr}.card::before,.card::after{display:none}.card .front{border-right:0;border-bottom:2px dashed color-mix(in srgb,var(--night) 30%,transparent)}.card dl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.contact{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;border-top:1px solid var(--rule);margin-top:clamp(40px,6vw,72px);padding-top:18px}
+.contact div{min-width:0}
+.contact b{display:block;font:800 clamp(22px,2.4vw,32px)/1.1 var(--display);text-transform:uppercase;overflow-wrap:anywhere;margin-top:6px}
+.contact a{text-decoration:none}.contact a:hover b{color:var(--amber)}
+@media (max-width:720px){.contact{grid-template-columns:1fr}}
+footer{padding-block:28px 40px;color:var(--dust)}
+footer .in{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+/* visor 4K */
+.lb{position:fixed;inset:0;z-index:60;background:rgba(8,8,9,.97);display:grid;grid-template-rows:auto 1fr auto;padding:calc(10px + env(safe-area-inset-top,0px)) max(12px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(12px,env(safe-area-inset-left,0px))}
+.lb .top,.lb .bot{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:40px}
+.lb .stage{position:relative;display:grid;place-items:center;min-height:0}
+.lb img{width:auto;height:auto;max-width:100%;max-height:calc(100dvh - 130px);object-fit:contain;transition:opacity .25s}
+.lb img.loading{opacity:.55;filter:blur(2px)}
+.lb button{background:none;border:1px solid var(--rule);color:var(--tube);font:500 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;padding:10px 14px;cursor:pointer}
+.lb button:hover{border-color:var(--tube)}
+.lb .hint{color:var(--dust)}
+@media (prefers-reduced-motion:reduce){.look .pic img{transition:none}}
+.hello{border-bottom:1px solid var(--rule);background:var(--slab)}
+.hello .in{display:flex;gap:12px;align-items:baseline;flex-wrap:wrap;padding-block:14px}
+.hello p{font:italic 400 19px/1.4 var(--serif)}
+.hello p b{font-style:normal;color:var(--amber);font-weight:400}
+</style>
+
+<header class="bar g"><div class="in">
+  <b>Tony Hanma</b>
+  <nav aria-label="Sections"><a href="#selects">Selects</a><a href="#looks">Looks</a><a href="#sheet">Contact sheet</a><a href="#card">Comp card</a></nav>
+</div></header>
+
+<aside class="hello g" id="hello" hidden><div class="in"><span class="lab">A note for you</span><p id="helloText"></p></div></aside>
+<main>
+<section class="hero g" id="top"><div class="in">
+  <div>
+    <p class="lab">Commercial model · Galina MOON MODELS · Osaka</p>
+    <h1 id="name"><span class="l1">Tony</span><span class="l2">Hanma</span></h1>
+    <p class="tag">Spanish, based in Osaka. Directed in <em>Spanish, Arabic, English</em> and Japanese.</p>
+  </div>
+  <figure class="pic" id="heroPic"><img src="fotos/4k/107.jpg" alt="Tony Hanma in the yellow number 60 jersey, sitting on a warehouse staircase" fetchpriority="high"><span class="fr">FR 107 · MASASHI</span></figure>
+</div></section>
+
+<section class="stats g" aria-label="Details"><div class="in">
+  <div class="st"><b>182 cm</b><span class="lab">Height</span></div>
+  <div class="st"><b>81 kg</b><span class="lab">Weight</span></div>
+  <div class="st"><b>Dark brown</b><span class="lab">Hair</span></div>
+  <div class="st"><b>Brown</b><span class="lab">Eyes</span></div>
+  <div class="st"><b>Full beard</b><span class="lab">Grooming</span></div>
+  <div class="st"><b>Kansai</b><span class="lab">Base</span></div>
+</div></section>
+
+<section class="g" id="selects"><div class="in">
+  <div class="sh"><h2>Selects</h2><p>Ten frames from an October 2026 night shoot with photographer Masashi, in a flower wholesaler's warehouse in Osaka. Tap any photo to open it in 4K.</p></div>
+</div>
+  <div class="reel" id="reel"><div class="track" id="track"></div></div>
+</section>
+
+<section class="g" id="looks"><div class="in">
+  <div class="sh"><h2>Looks</h2><p>Four wardrobe changes in one night: everyday black, a vintage sports jersey, a clean white tee, and the street outside after dark.</p></div>
+  <div id="lookList"></div>
+</div></section>
+
+<section class="g" id="sheet"><div class="in">
+  <div class="sh"><h2>Contact sheet</h2><p>All 41 retouched frames with their original frame numbers. Each one opens at 3840 px.</p></div>
+  <div class="sheet" id="sheetGrid"></div>
+</div></section>
+
+<section class="g" id="work"><div class="in">
+  <div class="sh"><h2>Work</h2><p>Commercial jobs booked through Galina MOON MODELS in 2026.</p></div>
+  <article class="job">
+    <div><h3>YUYAMA USA</h3><p class="lab when">Jul 2026 · Osaka</p><p>Corporate website, service technician role. Live at <a href="https://www.yuyama.us/support/" target="_blank" rel="noopener">yuyama.us/support</a>.</p></div>
+    <div class="pics" id="yuyama">
+      <img src="fotos/web/yuyama-3.jpg" alt="Tony Hanma as a service technician, YUYAMA" loading="lazy">
+      <img src="fotos/web/yuyama-1.jpg" alt="Tony Hanma with a pharmacist, YUYAMA" loading="lazy">
+      <img src="fotos/web/yuyama-2.jpg" alt="Tony Hanma on the phone, YUYAMA" loading="lazy">
+    </div>
+  </article>
+  <article class="job">
+    <div><h3>TOMBOW × Under Armour</h3><p class="lab when">Aug 2026 · Miki Stadium</p></div>
+    <div><p>“Sportswear 2026” campaign, shot at the stadium in Miki, Hyōgo. In use from November 2026 to October 2027.</p></div>
+  </article>
+</div></section>
+
+<section class="comp g" id="card"><div class="in">
+  <div class="sh" style="padding-top:0"><h2>Comp card</h2></div>
+  <div class="card">
+    <div class="front"><img src="fotos/web/066.jpg" alt="Tony Hanma holding white orchids, close portrait" loading="lazy"></div>
+    <div class="back">
+      <div class="nm">Tony<br>Hanma</div>
+      <div class="mini">
+        <img src="fotos/web/031.jpg" alt="" loading="lazy"><img src="fotos/web/045.jpg" alt="" loading="lazy">
+        <img src="fotos/web/028.jpg" alt="" loading="lazy"><img src="fotos/web/063.jpg" alt="" loading="lazy">
+      </div>
+      <dl>
+        <div><dt>Height</dt><dd>182 cm</dd></div><div><dt>Weight</dt><dd>81 kg</dd></div><div><dt>Hair</dt><dd>Dark brown</dd></div>
+        <div><dt>Eyes</dt><dd>Brown</dd></div><div><dt>Languages</dt><dd>ES · AR · EN</dd></div><div><dt>Base</dt><dd>Osaka</dd></div>
+      </dl>
+    </div>
+    <div class="seal" id="seal" aria-hidden="true">Galina<br>MOON<br>Models<br>Osaka</div>
+  </div>
+  <div class="contact">
+    <div><span class="lab">Agency</span><b>Galina MOON MODELS</b></div>
+    <a href="https://www.instagram.com/tonykansaiguide/" target="_blank" rel="noopener"><span class="lab">Instagram</span><b>@tonykansaiguide</b></a>
+    <div><span class="lab">Email</span><b>tony@tonykansaiguide.com</b></div>
+  </div>
+</div></section>
+</main>
+
+<footer class="g"><div class="in"><span class="lab">Tony Hanma · Osaka · 2026</span><span class="lab">Photography: Masashi · YUYAMA</span></div></footer>
+
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Photo viewer" data-lenis-prevent>
+  <div class="top"><span class="fr" id="lbFr"></span><button type="button" id="lbX">Close</button></div>
+  <div class="stage"><img id="lbImg" alt=""></div>
+  <div class="bot"><button type="button" id="lbPrev">← Prev</button><span class="lab hint" id="lbN"></span><button type="button" id="lbNext">Next →</button></div>
+</div>
+
+<script>
+// Enlace personal: ...?to=Echo saluda por su nombre a quien lo recibe
+(() => {
+  const to = (new URLSearchParams(location.search).get("to") || "").replace(/[^\p{L} .'-]/gu, "").slice(0, 40).trim();
+  if (!to) return;
+  const p = document.getElementById("helloText");
+  p.append("Hi ", Object.assign(document.createElement("b"), { textContent: to }), ", thank you for taking a look. Tap any photo to see it in 4K.");
+  document.getElementById("hello").hidden = false;
+})();
+</script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script>
+// Fotogramas por su número en la hoja de contacto de Masashi
+const SELECTS = [["107","Staircase"],["066","Orchids"],["082","Table"],["063","Close-up"],["045","Street lamp"],["024","Daisies"],["028","White tee"],["041","Vending machine"],["097","Rack"],["136","Fridge"]];
+const LOOKS = [
+  ["Everyday black","Black tee · warehouse", [["060","L"],["009","M"],["022","M"],["053","M"],["021","M"],["050","W"],["073","M"],["134","M"],["015","M"],["002","M"],["054","M"],["037","M"],["061","M"],["004","M"]]],
+  ["No. 60 jersey","Vintage sports jersey", [["031","L"],["032","M"],["033","M"],["074","M"],["090","M"],["083","L"],["086","M"],["109","M"],["119","M"],["097","M"]]],
+  ["White & teal","Clean tee · knit cap", [["049","L"],["047","M"],["064","M"],["065","W"],["028","M"],["063","M"]]],
+  ["After dark","Street, 10 pm", [["046","L"],["039","M"],["040","M"],["043","M"],["045","M"],["041","L"]]],
+];
+const ALL = ["002","004","009","015","021","022","024","028","031","032","033","037","039","040","041","043","045","046","047","049","050","053","054","060","061","063","064","065","066","073","074","082","083","086","090","097","107","109","119","134","136"];
+
+const fig = (n, cls, cap) => `<figure class="${cls}" data-n="${n}" tabindex="0"><div class="pic"><img src="fotos/web/${n}.jpg" alt="Tony Hanma, ${cap.toLowerCase()}, frame ${+n}" loading="lazy"></div><div class="cap"><span class="fr">FR ${n}</span><span>${cap}</span></div></figure>`;
+document.getElementById("track").innerHTML = SELECTS.map(([n, c]) => fig(n, "", c)).join("");
+document.getElementById("lookList").innerHTML = LOOKS.map(([t, sub, list], k) =>
+  `<div class="look"><header><span class="fr">LOOK ${k + 1}</span><h3>${t}</h3><span class="lab">${sub}</span></header>${list.map(([n, c]) => fig(n, c, t)).join("")}</div>`).join("");
+document.getElementById("sheetGrid").innerHTML = ALL.map(n =>
+  `<button type="button" data-n="${n}" aria-label="Open frame ${+n}"><img src="fotos/web/${n}.jpg" alt="" loading="lazy"><span class="fr">${n}</span></button>`).join("");
+
+// Visor: la miniatura se ve al instante y la de 4K la sustituye al llegar
+const lb = document.getElementById("lb"), lbImg = document.getElementById("lbImg");
+let set = [], at = 0, lenis = null;
+const src4k = n => n.startsWith("yuyama") ? `fotos/web/${n}.jpg` : `fotos/4k/${n}.jpg`;
+function show(k) {
+  at = (k + set.length) % set.length; const n = set[at];
+  lbImg.src = `fotos/web/${n}.jpg`; lbImg.classList.add("loading");
+  const hi = new Image(); hi.onload = () => { if (set[at] === n) { lbImg.src = hi.src; lbImg.classList.remove("loading"); } }; hi.src = src4k(n);
+  lbImg.alt = `Tony Hanma, frame ${n}`;
+  document.getElementById("lbFr").textContent = n.startsWith("yuyama") ? "YUYAMA USA" : `FR ${n} · 3840 px`;
+  document.getElementById("lbN").textContent = `${at + 1} / ${set.length}`;
+}
+function open(list, n) { set = list; show(list.indexOf(n)); lb.hidden = false; lenis?.stop(); document.getElementById("lbX").focus(); }
+function close() { lb.hidden = true; lenis?.start(); }
+document.addEventListener("click", e => {
+  const f = e.target.closest("[data-n]");
+  if (f && lb.hidden) {
+    const scope = f.closest(".track, .look, .sheet");
+    return open([...scope.querySelectorAll("[data-n]")].map(x => x.dataset.n), f.dataset.n);
+  }
+  const y = e.target.closest("#yuyama img");
+  if (y && lb.hidden) { const l = ["yuyama-3","yuyama-1","yuyama-2"]; return open(l, y.getAttribute("src").match(/yuyama-\d/)[0]); }
+  if (e.target.closest("#lbPrev")) show(at - 1);
+  else if (e.target.closest("#lbNext")) show(at + 1);
+  else if (e.target.closest("#lbX") || e.target.classList.contains("stage")) close();
+});
+addEventListener("keydown", e => {
+  if (lb.hidden) { if (e.key === "Enter" && e.target.matches("figure[data-n]")) e.target.click(); return; }
+  if (e.key === "Escape") close();
+  if (e.key === "ArrowRight") show(at + 1);
+  if (e.key === "ArrowLeft") show(at - 1);
+});
+let tx = null; lb.addEventListener("touchstart", e => tx = e.touches[0].clientX, {passive: true});
+lb.addEventListener("touchend", e => { if (tx === null) return; const d = e.changedTouches[0].clientX - tx; if (Math.abs(d) > 50) show(at + (d < 0 ? 1 : -1)); tx = null; });
+
+// Movimiento: Lenis + GSAP. Todo es visible sin animación; aquí solo se añade ritmo.
+const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+if (window.gsap && !calm) {
+  gsap.registerPlugin(ScrollTrigger, SplitText);
+  if (window.Lenis) {
+    lenis = new Lenis({ lerp: 0.1 });
+    lenis.on("scroll", ScrollTrigger.update);
+    gsap.ticker.add(t => lenis.raf(t * 1000)); gsap.ticker.lagSmoothing(0);
+    document.querySelectorAll('.bar a[href^="#"]').forEach(a => a.addEventListener("click", e => { e.preventDefault(); lenis.scrollTo(a.getAttribute("href"), { offset: -52 }); }));
+  }
+  document.fonts.ready.then(() => {
+    const split = SplitText.create("#name span", { type: "chars" });
+    gsap.from(split.chars, { yPercent: 105, rotate: 4, duration: 1.1, ease: "expo.out", stagger: 0.045 });
+  });
+  gsap.from("#heroPic", { clipPath: "inset(12% 8% 12% 8%)", duration: 1.4, ease: "expo.out" });
+  gsap.to("#heroPic img", { yPercent: -12, ease: "none", scrollTrigger: { trigger: ".hero", start: "top top", end: "bottom top", scrub: true } });
+
+  const mm = gsap.matchMedia();
+  mm.add("(min-width: 821px)", () => {
+    const track = document.getElementById("track");
+    const dist = () => track.scrollWidth - innerWidth + 32;
+    gsap.to(track, { x: () => -dist(), ease: "none",
+      scrollTrigger: { trigger: "#reel", start: "center center", end: () => "+=" + dist(), pin: "#selects", scrub: 0.6, invalidateOnRefresh: true, anticipatePin: 1 } });
+  });
+  gsap.utils.toArray(".look .pic img").forEach(img =>
+    gsap.fromTo(img, { yPercent: -8 }, { yPercent: 0, ease: "none", scrollTrigger: { trigger: img.parentElement, start: "top bottom", end: "bottom top", scrub: true } }));
+  gsap.utils.toArray(".look h3, .sh h2").forEach(h =>
+    gsap.from(h, { letterSpacing: "0.12em", duration: 1.2, ease: "expo.out", scrollTrigger: { trigger: h, start: "top 85%" } }));
+  // sello holográfico: gira el brillo con el ratón, como el de la tarjeta del kit
+  const seal = document.getElementById("seal");
+  document.querySelector(".card").addEventListener("pointermove", e => {
+    const r = seal.getBoundingClientRect();
+    seal.style.setProperty("--a", Math.atan2(e.clientY - r.top - r.height / 2, e.clientX - r.left - r.width / 2) * 57.3 + "deg");
+  });
+  addEventListener("load", () => ScrollTrigger.refresh());
+}
+</script>
+
+</body>
+</html>
